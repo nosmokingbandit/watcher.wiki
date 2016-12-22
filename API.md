@@ -17,6 +17,10 @@ All api requests must include a mode.
 
 Returns a list of movies in the user's Status page. Includes movie status, quality settings, and media information such as rating, plot, and imdb id.
 
+`/api?mode=liststatus&imdbid=tt1234567`
+
+Return the status of a single movie.
+
 #### addmovie
 `/api?mode=addmovie&imdbid=tt1234567`
 
