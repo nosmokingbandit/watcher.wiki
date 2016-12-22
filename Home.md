@@ -1,0 +1,9 @@
+Welcome to the watcher wiki!
+
+These pages are open to edit by the community. Feel free to improve on any documentation. The developers will often create and edit pages, but we are not responsible for all of the information present. Please attempt to troubleshoot any problems before reporting them to the developers.
+
+## Installation
+Installation instructions can be found in the [https://github.com/nosmokingbandit/watcher/blob/master/README.md](readme).
+
+## Supported Downloaders
+Watcher currently supports [http://nzbget.net/](NZBGet) and [https://sabnzbd.org/](SABnzbd).
