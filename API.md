@@ -12,8 +12,6 @@ The api can be accessed at:
 All api requests must include your api key.
 
 ## MODE
-`/api?mode=liststatus`
-
 All api requests must include a mode.
 
 #### liststatus
