@@ -1,15 +1,13 @@
-## API
-
-Watcher supplied a simple api for submitting and retrieving information.
+Watcher supplies a simple api for submitting and retrieving information.
 
 The api can be accessed at:
 
 `http://host:port/api`
 
-#### apikey
-`/api?apikey=abcdef123456789`
-
+## apikey
 All api requests must include your api key.
+
+`/api?apikey=abcdef123456789`
 
 ## MODE
 All api requests must include a mode.
