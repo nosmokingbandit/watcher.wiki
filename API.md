@@ -7,7 +7,7 @@ The api can be accessed at:
 `http://host:port/api`
 
 #### apikey
-`http://host:port/api?apikey=abcdef123456789`
+`/api?apikey=abcdef123456789`
 
 All api requests must include your api key.
 
