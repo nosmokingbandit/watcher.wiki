@@ -24,4 +24,4 @@ Returns a list of movies in the user's Status page. Includes movie status, quali
 #### addmovie
 `/api?mode=addmovie&imdbid=tt1234567`
 
-Adds movie to the user's wanted list. Adds with default quality options as defined in Settings/Quality.
+Adds movie to the user's wanted list. Adds with default quality options as defined in Settings/Quality. Returns success or failure message.
