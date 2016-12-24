@@ -1,4 +1,4 @@
-> ``Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
+Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
 
 #### Watcher
 * Open your config file and find the section `[Server]`
