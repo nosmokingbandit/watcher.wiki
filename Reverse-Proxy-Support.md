@@ -2,7 +2,7 @@ Watcher can be served behind a reverse proxy such as Nginx or Apache. A few thin
 
 #### Watcher
 * Open your config file and find the section `[Server]`
-* Change the line that says `behindproxy = false` to `behindproxy = false`
+* Change the line that says `behindproxy = false` to `behindproxy = true`
 
 After this your webui will be available at `address:port/watcher`
 
