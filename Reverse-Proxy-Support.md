@@ -15,7 +15,7 @@ After this your webui will be available at `address:port/watcher`
 Copy the following to your Nginx config.
 
 `
-location /watcher {
+    location /watcher {
 
     proxy_pass http://**ADDRESS**:**PORT**;
 
@@ -25,7 +25,7 @@ location /watcher {
 
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
-}
+    }
 `
 
 Change **ADDRESS** and **PORT** to the correct address and port for your watcher server.
