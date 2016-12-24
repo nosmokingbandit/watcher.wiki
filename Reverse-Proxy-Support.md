@@ -1,4 +1,4 @@
-Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
+> ``Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
 
 #### Watcher
 * Open your config file and find the section `[Server]`
@@ -14,11 +14,18 @@ After this your webui will be available at `address:port/watcher`
 #### Nginx
 Copy the following to your Nginx config.
 
->location /watcher {
->    proxy_pass http://**ADDRESS**:**PORT**;
->    proxy_set_header Host $host;
->    proxy_set_header X-Real-IP $remote_addr;
->    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
->}
+`
+location /watcher {
+
+    proxy_pass http://**ADDRESS**:**PORT**;
+
+    proxy_set_header Host $host;
+
+    proxy_set_header X-Real-IP $remote_addr;
+
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+}
+`
 
 Change **ADDRESS** and **PORT** to the correct address and port for your watcher server.
