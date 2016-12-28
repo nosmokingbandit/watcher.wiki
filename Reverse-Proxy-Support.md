@@ -31,4 +31,4 @@ Copy the following to your Nginx config.
     }
 
 
-Change \**location\**, \**ADDRESS\**, and \**PORT\** to the correct webroot, address, and port for your watcher server.
+Change \*location\*, \*ADDRESS\*, and \*PORT\* to the correct webroot, address, and port for your watcher server.
