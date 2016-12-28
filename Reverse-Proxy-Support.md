@@ -5,6 +5,8 @@ Watcher can be served behind a reverse proxy such as Nginx or Apache. A few thin
 * Change the line that says `behindproxy = false` to `behindproxy = true`
 * If you wish to use a different path than /watcher, change `webroot = /watcher` to `webroot = /my_path`
 
+It is always wise, when exposing an application to the internet, to secure it. You can enable user/password verification in Settings > Server.
+
 After this your webui will be available at `address:port/watcher`
 
 #### Post-Processing
