@@ -17,15 +17,21 @@ Save your settings and restart NZBGet.
 
 ## Sabnzbd
 Open the post-processing script in a text editor and modify the `conf` entry at the top of the file. If you are running Watcher behind a proxy such as Apache or Nginx you must use the full path to watcher, as shown in the example.
+```
+conf = {
 
-`conf = {`
-    `'watcherapi': '12345678987654321',`
-    `'watcheraddress': 'http://localhost:9090/watcher',`
-    `'sabkey': 'SABAPIKEY',`
-    `'sabhost': 'localhost',`
-    `'sabport': '8080'`
-`}`
+    'watcherapi': '12345678987654321',
 
+    'watcheraddress': 'http://localhost:9090/watcher',
+
+    'sabkey': 'SABAPIKEY',
+
+    'sabhost': 'localhost',
+
+    'sabport': '8080'
+
+}
+```
 Open Sabnzbd and set up a new category. The category name *must* match the category set up in Watcher's downloader settings.
 
 ![](http://i.imgur.com/3RoZeIz.png)
