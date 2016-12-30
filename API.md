@@ -30,3 +30,20 @@ Adds movie to the user's wanted list. Adds with default quality options as defin
 `/api?mode=removemovie&imdbid=tt1234567`
 
 Removes movie from the user's wanted list. Returns success or failure message.
+
+#### version
+
+*Request*
+
+`/api?mode=version`
+
+*Response*
+```
+{
+  "version": "a1353128cb53e58a157734b1a81b1a48a79ced63",
+  "response": "true"
+}
+```
+
+Returns the current version of Watcher.
+
