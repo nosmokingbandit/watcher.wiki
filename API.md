@@ -4,6 +4,10 @@ The api can be accessed at:
 
 `http://host:port/api`
 
+Or, if using custom webroot:
+
+`http://host:port/watcher/api`
+
 ## apikey
 All api requests must include your api key.
 
