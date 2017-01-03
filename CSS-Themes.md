@@ -8,7 +8,7 @@ The Theme folder **needs** to have a CSS file that corresponds with **every base
 
 ## Integration
 
-Custom theme CSS is loaded after the default CSS, so changes to an element, `body` for example, will take precedence over the default CSS. There may be some instances where an `!important` CSS enumerator appear within the default CSS, but these should also be superseded by the theme CSS.
+Custom theme CSS is loaded after the default CSS, so changes to an element, `body` for example, will take precedence over the default CSS. There may be some instances where an `!important` CSS enumerator appears within the default CSS, but these should also be superseded by the theme CSS.
 
 ## Updates
 
