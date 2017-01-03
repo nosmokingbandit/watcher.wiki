@@ -1,5 +1,3 @@
-# CSS Themes
-
 Watcher has the ability to accommodate user created CSS themes. You can create a custom theme by adding a folder to the `watcher/static/css/` directory. The name of the folder will be added to the theme drop-down list upon a restart of the application. Please ensure that the theme folder name is unique and descriptive.
 
 ## Overview
