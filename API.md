@@ -10,7 +10,7 @@ Or, if using custom webroot:
 
 All api requests will include key: value of response: true/false to indicate success or failure of the intended action.
 
-`{'response': 'true'}
+`{'response': 'true'}`
 
 ## apikey
 All api requests must include your api key.
