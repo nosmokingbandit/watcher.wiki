@@ -31,7 +31,7 @@ Create a file called net.nosmokingbandit.watcher.plist in your ~/Library/LaunchA
 Change line 21 to the absolute path of your watcher folder
 Make sure your watcher folder matches your user permissions (otherwise the launchd service might fail to start):
 
-sudo chown -R $(whoami) /opt/watcher
+`sudo chown -R $(whoami) /opt/watcher` (change this path to the path of your watcher folder from above)
 
 In Terminal:
 
