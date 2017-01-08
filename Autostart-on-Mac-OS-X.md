@@ -35,9 +35,9 @@ sudo chown -R $(whoami) /opt/watcher
 
 In Terminal:
 
-To enable the daemon: ```launchctl load ~/Library/LaunchAgents/net.nosmokingbandit.watcher.plist```
+To enable the daemon: `launchctl load ~/Library/LaunchAgents/net.nosmokingbandit.watcher.plist`
 
-To disable the daemon: ```launchctl unload ~/Library/LaunchAgents/net.nosmokingbandit.watcher.plist```
+To disable the daemon: `launchctl unload ~/Library/LaunchAgents/net.nosmokingbandit.watcher.plist`
 
 Enjoy! This will automatically start watcher when you login
 
@@ -73,8 +73,8 @@ Create a file called net.nosmokingbandit.watcher.plist in your /Library/LaunchAg
 Change line 21 to the absolute path of your watcher folder
 In Terminal:
 
-To enable the daemon: ```sudo launchctl load /Library/LaunchAgents/net.nosmokingbandit.watcher.plist```
+To enable the daemon: `sudo launchctl load /Library/LaunchAgents/net.nosmokingbandit.watcher.plist`
 
-To disable the daemon: ```sudo launchctl unload /Library/LaunchAgents/net.nosmokingbandit.watcher.plist```
+To disable the daemon: `sudo launchctl unload /Library/LaunchAgents/net.nosmokingbandit.watcher.plist`
 
 Enjoy! This will automatically start watcher when your machine boots
