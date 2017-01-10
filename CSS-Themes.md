@@ -27,9 +27,6 @@ Development reserves the right to unintentionally break any custom theme through
 Themes currently integrated in the Watcher repository will be supported on an on-going, semi-voluntary basis. User-created  themes not included in the Watcher repo cannot be explicitly supported by the development team. Use at your own risk. Should a theme manage to render the UI unusable, simply delete it from the `watcher/static/css/` folder.
 
 Themes may be submitted to the development team by initiating a Pull request.
-
 Pull requests MUST include the theme folder and nothing else.
-
 Pull requests MUST be submitted to the [testing](https://github.com/nosmokingbandit/watcher/tree/testing) branch.
-
 Theme files will be reviewed for quality and uniformity before acceptance. This process will take an arbitrary amount of time due to other more pressing issues that may be present.
