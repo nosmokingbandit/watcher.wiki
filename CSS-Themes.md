@@ -8,6 +8,8 @@ There is a separate CSS file for each page, as well as a base style.css that is 
 
 The Theme folder **needs** to have a CSS file that corresponds with **every base CSS file**.  If no changes or modifications are needed for a specific CSS file, they may be completely blank. This may be common with the `movie_info_popup.css` and `movie_status_popup.css` files in particular.
 
+A good way to start is to copy the built-in theme Midnight. This theme's css is very slim and should contain everything you need to start a new color scheme.
+
 ## Integration
 
 Custom theme CSS is loaded after the default CSS, so changes to an element, `body` for example, will take precedence over the default CSS. The lead developer feels that !important statements are evil and will never be included in any Default CSS sheets, so you have full liberty to theme anything you see fit.
