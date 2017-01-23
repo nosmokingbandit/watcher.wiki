@@ -19,6 +19,6 @@ You may use a separate list than the main Watchlist on IMDB.
 * Open `http://www.imdb.com/` in your browser and sign in.
 * On the top bar to the right, click on your username. You will be taken to your IMDB profile page.
 * Find the section labeled **Your Lists** and click on the title of your desired list.
-* Click on the rss icon near the top-right corner of the list (http://i.imgur.com/L4A2yPY.gif)
+* Click on the rss icon near the top-right corner of the list [](http://i.imgur.com/L4A2yPY.gif)
 * You will be taken to a url similar to `http://rss.imdb.com/list/ls000000000/`. Copy this to Watcher.
 * Restart Watcher to enable to scheduler to automatically sync. The first sync will occur approximately 5 minutes after Watcher start.
