@@ -73,6 +73,7 @@ Plugins may then be enabled in Settings > Plugins. Enable the plugin by checking
 
 ## How
 Since the plugins are executed using the same python binary you used to start Watcher, plugins must be compatible with that python version as well. There are minimal differences between python 2.7.9 and newer, so this should be of little concern.
+
 Plugins are executed sequentially in a separate thread as to not block the main application.
 
 ```
