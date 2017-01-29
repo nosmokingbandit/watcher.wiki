@@ -51,8 +51,8 @@ The script will receive the following command line arguments:
 | 2        | IMDB ID       | tt0063350                                    |
 | 3        | Resolution    | 1080P                                        |
 | 4        | Rated         | PG-13                                        |
-| 5        | Original File | /home/user/downloads/movie.mvk               |
-| 6        | New File      | /home/user/movies/movie.mvk                  |
+| 5        | Original File | /home/user/downloads/movie.mkv               |
+| 6        | New File      | /home/user/movies/movie.mkv                  |
 | 7        | Download ID   | 123456789                                    |
 | 8        | Finished Date | 2017-01-01                                   |
 
