@@ -109,8 +109,8 @@ sys.exit('Something when horribly wrong')
 
 Will result in the following log entries:
 ```
-INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_plugin.py - Something went horribly wrong
-INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_plugin.py - Execution failed. Exit code 1
+INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_broken_plugin.py - Something went horribly wrong
+INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_broken_plugin.py - Execution failed. Exit code 1
 ```
 
 #### Example
