@@ -18,6 +18,8 @@ The script will receive the following command line arguments:
 | 2        | Year            | 1968                                      |
 | 3        | IMDB ID         | tt0063350                                 |
 | 4        | Quality Profile | Default                                   |
+| 5        | Config          | {"key1": "value1", "key2": "value2"}      |
+
 
 #### Snatched Release
 When a release is snatched and sent to a download client.
@@ -35,6 +37,7 @@ The script will receive the following command line arguments:
 | 6        | Download ID     | 12                                                    |
 | 7        | Indexer         | www.indexer.com                                       |
 | 8        | Info Link       | www.indexer.com/details/123456789                     |
+| 9        | Config          | {"key1": "value1", "key2": "value2"}                  |
 
 Note that info_link will be url encoded.
 `www.indexer.com%2Fdetails%2F123456789`
@@ -55,6 +58,8 @@ The script will receive the following command line arguments:
 | 6        | New File      | /home/user/movies/movie.mkv                  |
 | 7        | Download ID   | 123456789                                    |
 | 8        | Finished Date | 2017-01-01                                   |
+| 9        | Config          | {"key1": "value1", "key2": "value2"}       |
+
 
 Note that Original File and New File may be `None` when moving or renaming is disabled.
 When processing downloads that were not snatched by Watcher, several other arguments may also be `None`.
@@ -113,6 +118,26 @@ INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_broken_plugin.py - Somethi
 INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_broken_plugin.py - Execution failed. Exit code 1
 ```
 
+#### Config
+User-editable configs can be provided with any plugin. Place a `.conf` file in the plugin directory with the same name as your plugin file. So `my_plugin.py` would use the config `my_plugin.conf`.
+
+Config files must include only a plain-text JSON object.
+
+```
+{
+  "host": "localhost", 
+  "port": "9090", 
+  "name": "Watcher"
+}
+```
+
+The user will be able to modify any of these values in Settings > Plugins.
+
+The config will then be passed to the plugin as the final argument. All key:value pairs in the config will be represented as string, regardless of content. It is the responsibility of the plugin author to parse integers or split lists according to their needs.
+
+Since the JSON object must be passed to the script as a string you will need to load it in your script. Once loaded you can treat it as a normal python dictionary. Check the example section for clarification.
+
+
 #### Example
 A basic example is as follows:
 
@@ -123,6 +148,22 @@ import sys
 script, title, year, imdbid, quality = sys.argv
 
 print 'Executing plugin {} for {}'.format(script, title)
+
+sys.exit(0)
+```
+
+This example shows how to load a config file.
+
+```
+# Added movie script template
+import json
+import sys
+
+script, title, year, imdbid, quality, config_json = sys.argv
+
+config = json.loads(config_json)
+
+# type(config) is now <'dict'>
 
 sys.exit(0)
 ```
