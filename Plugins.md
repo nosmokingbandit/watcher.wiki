@@ -139,6 +139,8 @@ Since the JSON object must be passed to the script as a string you will need to 
 
 
 #### Example
+An example of a functional plugin is `Pushbullet Notify`, included with Watcher. This is a good example to see how parameters and conf information is sent to the plugin.
+
 A basic example is as follows:
 
 ```
