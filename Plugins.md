@@ -30,14 +30,15 @@ The script will receive the following command line arguments:
 |----------|-----------------|-------------------------------------------------------|
 | 0        | Script          | /opt/watcher/plugins/added/snatched_movie.py          |
 | 1        | Title           | Night of the Living Dead                              |
-| 2        | IMDB ID         | tt0063350                                             |
-| 3        | Resolution      | 1080P                                                 |
-| 4        | Type            | nzb                                                   |
-| 5        | Download client | NZBGet                                                |
-| 6        | Download ID     | 12                                                    |
-| 7        | Indexer         | www.indexer.com                                       |
-| 8        | Info Link       | www.indexer.com/details/123456789                     |
-| 9        | Config          | {"key1": "value1", "key2": "value2"}                  |
+| 2        | Year            | 1968                                                  |
+| 3        | IMDB ID         | tt0063350                                             |
+| 4        | Resolution      | 1080P                                                 |
+| 5        | Type            | nzb                                                   |
+| 6        | Download client | NZBGet                                                |
+| 7        | Download ID     | 12                                                    |
+| 8        | Indexer         | www.indexer.com                                       |
+| 9        | Info Link       | www.indexer.com/details/123456789                     |
+| 10       | Config          | {"key1": "value1", "key2": "value2"}                  |
 
 Note that info_link will be url encoded.
 `www.indexer.com%2Fdetails%2F123456789`
