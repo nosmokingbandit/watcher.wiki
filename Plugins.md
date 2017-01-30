@@ -29,7 +29,7 @@ The script will receive the following command line arguments:
 | Position | Argument        | Example                                               |
 |----------|-----------------|-------------------------------------------------------|
 | 0        | Script          | /opt/watcher/plugins/added/snatched_movie.py          |
-| 1        | Title           | Night of the Living Dead                              |
+| 1        | Title           | Night.of.the.Living.Dead.BR-Rip.AAC.Group             |
 | 2        | IMDB ID         | tt0063350                                             |
 | 3        | Resolution      | 1080P                                                 |
 | 4        | Type            | nzb                                                   |
@@ -50,7 +50,7 @@ The script will receive the following command line arguments:
 | Position | Argument      | Example                                      |
 |----------|---------------|----------------------------------------------|
 | 0        | Script        | /opt/watcher/plugins/added/finished_movie.py |
-| 1        | Title         | Night.of.the.Living.Dead.BR-Rip.AAC.Group    |
+| 1        | Title         | Night of the Living Dead                     |
 | 2        | IMDB ID       | tt0063350                                    |
 | 3        | Resolution    | 1080P                                        |
 | 4        | Rated         | PG-13                                        |
