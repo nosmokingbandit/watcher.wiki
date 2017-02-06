@@ -147,7 +147,7 @@ A basic example is as follows:
 # Added movie script template
 import sys
 
-script, title, year, imdbid, quality = sys.argv
+script, title, year, imdbid, quality, config_json = sys.argv
 
 print 'Executing plugin {} for {}'.format(script, title)
 
