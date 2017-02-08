@@ -51,7 +51,7 @@ category = 'Watcher'
 ```
 
 Open Deluge and open `Edit > Preferences`. Click on `Plugins` and enable the plugin `Execute`.
-Click on `Execute` and add a new even `Torrent Complete`. Enter the path to the post-processing script and click `Add`.
+Click on `Execute` and add a new event `Torrent Complete`. Enter the path to the post-processing script and click `Add`.
 
 ![](http://i.imgur.com/qtqOOXH.png)
 
