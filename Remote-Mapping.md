@@ -16,7 +16,7 @@ Linux operating systems typically share home folders, so for this example I'm go
 ## The Local Path
 This is the path of the network share on the computer on which Watcher runs. The exact path structure will vary slightly depending on your operating system.
 
-In my example, my Watcher computer will be running Windows 10. I am connected to my download client computer's share and can access it via Explorer, and I've confirmed that I can write to the share.
+In this example, my Watcher computer will be running Windows 10. I am connected to my download client computer's share and can access it via Explorer, and I've confirmed that I can write to the share.
 
 My server's name is `DownloadPC`, which makes my share `\\DownloadPC\username\`. Windows paths use back-slashes, but are compatible with forward-slashes, which the rest of the computing world uses, so we are going to use the path `//DownloadPC/username/` and enter that into Watcher.
 
