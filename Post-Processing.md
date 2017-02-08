@@ -1,4 +1,4 @@
-Watcher supplies a method to post-process completed or failed downloads. Currently Watcher only supports NZBGet and Sabnzbd.
+Watcher supplies a method to post-process completed or failed downloads for all supported download clients.
 
 ## Scripts
 
