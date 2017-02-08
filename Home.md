@@ -5,5 +5,5 @@ These pages are open to edit by the community. Feel free to improve on any docum
 ## Installation
 Installation instructions can be found in the [readme](https://github.com/nosmokingbandit/watcher/blob/master/README.md).
 
-## Supported Downloaders
-Watcher currently supports [NZBGet](http://nzbget.net/) and [SABnzbd](https://sabnzbd.org/) for Usenet, and Deluge, Tranmsission, and QBittorrent for Torrents.
+## Supported Download Clients
+Watcher currently supports [NZBGet](http://nzbget.net/) and [SABnzbd](https://sabnzbd.org/) for Usenet, and Deluge, Tranmsission, and QBittorrent for Torrents. Feel free to create an Issue to request your download client of choice.
