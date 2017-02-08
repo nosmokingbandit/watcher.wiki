@@ -31,6 +31,8 @@ However, if Watcher is to move the movie to a directory such as `/media/usb1/mov
 
 In the moving settings you need not specific the local path for the destination. You may use either `/home/username/downloads/movies/{title} ({year})/` *or* `//DownloadPC/username/downloads/movies/{title} ({year})/`
 
-
+## Important details
 It is **critical** that the paths' endpoints match. Had we instead mapped the remote path `/home/username/downloads/movies/` we would need to use the local path `//DownloadPC/username/downloads/movies/`.
+
+Ensure that both paths end with or without a trailing slash. `//DownloadPC/username/`:`/home/username/` **OR** `//DownloadPC/username`:`/home/username`. Do not use `//DownloadPC/username/`:`/home/username`
 
