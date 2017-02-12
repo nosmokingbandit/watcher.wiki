@@ -186,4 +186,6 @@ A typical response is as follows:
     }
 }
 ```
-response['status'] be 'finished' if all tasks complete successfully or 'incomplete' should any task fail. 
+response['status'] be 'finished' if all tasks complete successfully or 'incomplete' should any task fail.
+
+Several other fields may be blank contingent on Watcher's ability to parse the metadata from the information given. 
