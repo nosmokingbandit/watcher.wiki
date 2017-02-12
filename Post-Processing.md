@@ -97,3 +97,93 @@ It my be necessary to preface the script path with `python` depending on your en
 ![](http://i.imgur.com/go6mPo7.png)
 
 Apply settings and restart QBittorrent.
+
+
+## Creating a Post-Processing request
+
+If you need to send a post-processing request manually, or through another script, the process if fairly straightforward.
+
+You will need to send a POST request to the Watcher server, using the url "http://ipaddress:9090/postprocessing/
+
+The request needs to pass a JSON object with the following keys:
+`apikey` Watcher's API key
+`mode` 'complete' or 'failed'
+`guid` For NZB's the full download link to the file. For torrents or magnets use the torrent hash. Can be `none` as well, but search results will not be marked as Bad or Finished.
+`path` File path to the download. Can be a directory or single file.
+
+A large timeout is necessary for the POST request response when moving large files across slower media. Tailor this to fit your needs.
+
+The response from Watcher will be a JSON object with a large amount of post-processing data.
+
+A quick example of this in python is:
+```
+import json
+import urllib
+import urllib2
+
+data = {'apikey': '123456789abcdef', 'mode': 'complete', 'guid': '123456789ABCDEFEDCBA9876543210', 'path': '/home/user/downloads/Super.Cool.Movie.2017'}
+
+post_data = urllib.urlencode(data)
+
+request = urllib2.Request(url, post_data)
+
+response = json.loads(urllib2.urlopen(request, timeout=300))
+
+```
+
+A typical response is as follows:
+```
+{
+    "status": "finished", 
+    "tasks": {
+        "update_movie_status": "true", 
+        "0123456789ABCDEFEDBCA9876543210": {
+            "update_SEARCHRESULTS": "true", 
+            "update_MARKEDRESULTS": "true"
+        }, 
+        "mover": {
+            "enabled": "true", 
+            "response": "true"
+        }, 
+        "cleanup": {
+            "enabled": "true", 
+            "response": "true"
+        }, 
+        "renamer": {
+            "enabled": "true", 
+            "response": "true"
+        }
+    }, 
+    "data": {
+        "orig_filename": "/home/user/downloads/Super.Cool.Movie.2017/Super.Cool.Movie.2017.mkv", 
+        "finished_score": 715, 
+        "year": "2017", 
+        "guid": "0123456789ABCDEFEDBCA9876543210", 
+        "audiocodec": "DTS", 
+        "predb": "found", 
+        "rated": "R", 
+        "container": "mkv", 
+        "downloadid": "0123456789ABCDEFEDBCA9876543210", 
+        "title": "Super Cool Movie", 
+        "imdbid": "tt1355631", 
+        "filename": "/home/user/downloads/Super Cool Movie (2017) 1080P DTS.mkv", 
+        "source": "BluRay", 
+        "score": "6.5",
+        "new_file_location": "/home/user/Movies/Super Cool Movie (2017) 1080P DTS.mkv", 
+        "status": "Snatched", 
+        "finished_date": "2017-02-10", 
+        "videocodec": "x264", 
+        "poster": "images/poster/tt0000000.jpg", 
+        "added_date": "2017-01-01", 
+        "releasegroup": "", 
+        "path": "/home/user/downloads/Super.Cool.Movie.2017/", 
+        "apikey": "1c528e78c625e64e9a008d86a1b207cc", 
+        "name": "Super.Cool.Movie.2017", 
+        "url": "https://www.themoviedb.org/movie/000000", 
+        "release_date": "2017-01-01", 
+        "mode": "complete", 
+        "resolution": "1080p"
+    }
+}
+```
+response['status'] be 'finished' if all tasks complete successfully or 'incomplete' should any task fail. 
