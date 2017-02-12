@@ -165,7 +165,7 @@ A typical response is as follows:
         "container": "mkv", 
         "downloadid": "0123456789ABCDEFEDBCA9876543210", 
         "title": "Super Cool Movie", 
-        "imdbid": "tt1355631", 
+        "imdbid": "tt0000000", 
         "filename": "/home/user/downloads/Super Cool Movie (2017) 1080P DTS.mkv", 
         "source": "BluRay", 
         "score": "6.5",
@@ -179,7 +179,7 @@ A typical response is as follows:
         "path": "/home/user/downloads/Super.Cool.Movie.2017/", 
         "apikey": "1c528e78c625e64e9a008d86a1b207cc", 
         "name": "Super.Cool.Movie.2017", 
-        "url": "https://www.themoviedb.org/movie/000000", 
+        "url": "https://www.themoviedb.org/movie/tt000000", 
         "release_date": "2017-01-01", 
         "mode": "complete", 
         "resolution": "1080p"
