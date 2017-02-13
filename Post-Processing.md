@@ -103,7 +103,7 @@ Apply settings and restart QBittorrent.
 
 If you need to send a post-processing request manually, or through another script, the process if fairly straightforward.
 
-You will need to send a POST request to the Watcher server, using the url "http://ipaddress:9090/postprocessing/
+You will need to send a POST request to the Watcher server, using the url `http://ipaddress:9090/postprocessing/`
 
 The request needs to pass a JSON object with the following keys:
 `apikey` Watcher's API key
