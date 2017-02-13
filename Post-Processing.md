@@ -106,9 +106,12 @@ If you need to send a post-processing request manually, or through another scrip
 You will need to send a POST request to the Watcher server, using the url `http://ipaddress:9090/postprocessing/`
 
 The request needs to pass a JSON object with the following keys:
-`apikey` Watcher's API key
-`mode` 'complete' or 'failed'
+`apikey` Watcher's API key.
+
+`mode` 'complete' or 'failed'.
+
 `guid` For NZB's the full download link to the file. For torrents or magnets use the torrent hash. Can be `none` as well, but search results will not be marked as Bad or Finished.
+
 `path` File path to the download. Can be a directory or single file.
 
 A large timeout is necessary for the POST request response when moving large files across slower media. Tailor this to fit your needs.
