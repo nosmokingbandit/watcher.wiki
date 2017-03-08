@@ -79,6 +79,13 @@ Change the following two lines:
 
 Save your changes and start Transmission.
 
+Getting transmission to execute python scripts directly can be hit-or-miss, so it may be necessary to use a shell script to execute the Watcher post-script:
+
+```
+#!/bin/sh
+/usr/bin/python2 /path/to/script/transmission.py
+```
+
 ## QBittorrent
 
 Open the post-processing script in a text editor and modify the config section at the top of the file. If you are running Watcher behind a proxy such as Apache or Nginx you must use the full path to watcher, as shown in the example.
