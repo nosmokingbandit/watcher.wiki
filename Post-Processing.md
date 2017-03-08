@@ -83,7 +83,7 @@ Getting transmission to execute python scripts directly can be hit-or-miss, so i
 
 ```
 #!/bin/sh
-/usr/bin/python2 /path/to/script/transmission.py
+/usr/bin/python /path/to/script/transmission.py
 ```
 
 ## QBittorrent
