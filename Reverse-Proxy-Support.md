@@ -1,13 +1,12 @@
 Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
 
 #### Watcher
-* Open your config file config.cfg and find the "Server" block
-* Change the line that says "customwebroot": false, to "customwebroot": true,
-* If you wish to use a different path than /watcher, change "customwebrootpath": "/watcher",  to         "customwebrootpath": "/mypath", 
+* Open Settings > Server
+* Enable the option `Use custom webroot` and enter your desired path.
 
-It is always wise, when exposing an application to the internet, to secure it. You can enable user/password verification in Settings > Server.
+It is always wise, when exposing an application to the internet, to secure it. You can enable user/password verification in Settings > Server > Interface.
 
-After this your webui will be available at `address/watcher`
+After this your webui will be available at `http://address:port/watcher`
 
 #### Post-Processing
 * Open your Watcher post-processing script
