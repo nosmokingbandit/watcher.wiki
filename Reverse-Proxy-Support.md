@@ -1,5 +1,7 @@
 Watcher can be served behind a reverse proxy such as Nginx or Apache. A few things must be adjusted to enable this.
 
+This guide will create a basic reverse-proxy setup and may require different configuration depending on your specific environment.
+
 #### Watcher
 * Open Settings > Server
 * Enable the option `Use custom webroot` and enter your desired path.
