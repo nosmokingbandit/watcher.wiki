@@ -105,6 +105,27 @@ It my be necessary to preface the script path with `python` depending on your en
 
 Apply settings and restart QBittorrent.
 
+## rTorrent
+
+Open the post-processing script in a text editor and modify the config section at the top of the file. If you are running Watcher behind a proxy such as Apache or Nginx you must use the full path to watcher, as shown in the example.
+
+The `label` *must* match the label set in Settings > Downloader.
+
+```
+watcherapi = '12345678987654321'
+watcheraddress = 'http://localhost:9090/watcher'
+category = 'Watcher'
+```
+
+Open your rTorrent config file, typically located at `~/.rtorrent.rc`
+
+Add the following line:
+
+`system.method.set_key = event.download.finished,Watcher,"execute={/usr/bin/python,/PATH/TO/RTORRENT.PY,\"$d.get_custom1=\",\"$d.get_name=\",\"$d.get_hash=\",\"$d.get_base_path=\"}"`
+
+Change `/PATH/TO/RTORRENT.PY` to the absolute path of the rTorrent post-processing script. If your python binary is in a different location than `/usr/bin/python` you may need to change that as well.
+
+Save the file and restart rTorrent.
 
 ## Creating a Post-Processing request
 
