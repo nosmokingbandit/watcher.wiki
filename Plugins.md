@@ -1,6 +1,6 @@
 Watcher supplies a simple method to run external scripts, or `plugins`, when triggered by various events.
 
-Plugins can be found and submitted in the [watcherplugins](https://github.com/nosmokingbandit/watcherplugins) repo.
+Plugins can be found and submitted in the **[watcherplugins](https://github.com/nosmokingbandit/watcherplugins)** repo.
 
 ## What
 
