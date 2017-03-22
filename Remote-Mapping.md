@@ -5,7 +5,7 @@ Watcher will need access to both the download directory and target directory if 
 In settings/postprocessing you may configure multiple remotely mapped paths.
 
 ## The Remote Path
-This is the directory on the computer on which you download client runs. The remote path you select needs to be the download directory or one of its parent folders.
+This is the directory on the computer on which your download client runs. The remote path you select needs to be the download directory or one of its parent folders.
 
 For example, let's say your download client saves Watcher downloads in `/home/username/downloads/movies/Watcher/`. You can choose any directory in that tree to remotely map. It is generally safer to map the highest folder possible, but in this case we can choose `/home/username/`, `/home/username/downloads/`, `/home/username/downloads/`, or `/home/username/downloads/movies/Watcher/`.
 
