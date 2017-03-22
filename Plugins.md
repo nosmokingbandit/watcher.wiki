@@ -1,5 +1,7 @@
 Watcher supplies a simple method to run external scripts, or `plugins`, when triggered by various events.
 
+Plugins can be found and submitted in the [watcherplugins](https://github.com/nosmokingbandit/watcherplugins) repo.
+
 ## What
 
 Watcher is able to execute a python script when triggered by certain events. The script will be passed several arguments which will vary depending on the calling event. Plugins will be executed using the same python binary that executed Watcher. All arguments are passed as strings.
