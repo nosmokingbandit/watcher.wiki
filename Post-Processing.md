@@ -51,9 +51,15 @@ category = 'Watcher'
 ```
 
 Open Deluge and open `Edit > Preferences`. Click on `Plugins` and enable the plugin `Execute`.
-Click on `Execute` and add a new event `Torrent Complete`. Enter the path to the post-processing script and click `Add`.
+Click on `Execute` and add a new event `Torrent Complete`. 
+
+If using Linux or a similar OS, enter the path to the post-processing script and click `Add`.
 
 ![](http://i.imgur.com/qtqOOXH.png)
+
+If using Windows, enter the path to `deluge.bat` and click `Add`. In Windows, Deluge is unable to execute python directly. Deluge is, however, able to execute a batch file which in turn executes the python script. `deluge.bat` must stay in the same directory as `deluge.py`.
+
+![](http://i.imgur.com/3u1D7Mu.png)
 
 Apply the changes and restart Deluge.
 
